@@ -1,0 +1,40 @@
+{
+  "groups": [
+    {
+      "name": "middleware.logging.transactions",
+      "type": "com.middleware.payment.config.TransactionLoggingProperties",
+      "sourceType": "com.middleware.payment.config.TransactionLoggingProperties"
+    },
+    {
+      "name": "middleware.tcp",
+      "type": "com.middleware.payment.config.TcpServerProperties",
+      "sourceType": "com.middleware.payment.config.TcpServerProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "middleware.logging.transactions.file-name",
+      "type": "java.lang.String",
+      "sourceType": "com.middleware.payment.config.TransactionLoggingProperties"
+    },
+    {
+      "name": "middleware.logging.transactions.raw-iso-enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.middleware.payment.config.TransactionLoggingProperties",
+      "defaultValue": false
+    },
+    {
+      "name": "middleware.tcp.buffer-size",
+      "type": "java.lang.Integer",
+      "sourceType": "com.middleware.payment.config.TcpServerProperties",
+      "defaultValue": 0
+    },
+    {
+      "name": "middleware.tcp.port",
+      "type": "java.lang.Integer",
+      "sourceType": "com.middleware.payment.config.TcpServerProperties",
+      "defaultValue": 0
+    }
+  ],
+  "hints": []
+}

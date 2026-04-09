@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: payment-middleware
+
+logging:
+  level:
+    root: INFO
+  file:
+    name: logs/payment-middleware.log
+
+middleware:
+  tcp:
+    port: 5555
+    bufferSize: 4096
+  logging:
+    transactions:
+      fileName: logs/transactions.log
+      rawIsoEnabled: false

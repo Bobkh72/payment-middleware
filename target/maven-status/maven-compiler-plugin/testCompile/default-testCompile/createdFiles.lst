@@ -1,0 +1,9 @@
+com\middleware\payment\logging\IsoMessageLogSanitizerTests.class
+com\middleware\payment\util\HexUtilTests.class
+com\middleware\payment\logging\TransactionLogFormatterTests.class
+com\middleware\payment\PaymentMiddlewareApplicationTests.class
+com\middleware\payment\iso8583\FieldValueReaderTests.class
+com\middleware\payment\iso8583\IsoResponseDispatcherTests.class
+com\middleware\payment\iso8583\BitmapParserTests.class
+com\middleware\payment\iso8583\IsoParserTests.class
+com\middleware\payment\iso8583\IsoResponseDispatcherTests$FixedAuthCodeGenerator.class

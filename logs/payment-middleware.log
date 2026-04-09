@@ -1,0 +1,62 @@
+2026-03-30T00:01:10.243+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : Starting PaymentMiddlewareApplicationTests using Java 21.0.3 with PID 8876 (started by HP in C:\Users\HP\Documents\GitHub\payment-middleware)
+2026-03-30T00:01:10.245+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : No active profile set, falling back to 1 default profile: "default"
+2026-03-30T00:01:10.898+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : Started PaymentMiddlewareApplicationTests in 1.296 seconds (process running for 2.769)
+2026-03-30T00:01:10.910+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : Payment middleware application started successfully
+2026-03-30T00:01:10.923+03:00 INFO  --- [pos-tcp-acceptor] c.m.payment.tcp.PosTcpServer : POS TCP server listening on port 5555
+2026-03-30T00:01:12.112+03:00 INFO  --- [SpringApplicationShutdownHook] c.m.payment.tcp.PosTcpServer : POS TCP server stopped
+2026-03-30T00:03:19.076+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : Starting PaymentMiddlewareApplicationTests using Java 21.0.3 with PID 17980 (started by HP in C:\Users\HP\Documents\GitHub\payment-middleware)
+2026-03-30T00:03:19.078+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : No active profile set, falling back to 1 default profile: "default"
+2026-03-30T00:03:19.712+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : Started PaymentMiddlewareApplicationTests in 1.243 seconds (process running for 2.666)
+2026-03-30T00:03:19.719+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : Payment middleware application started successfully
+2026-03-30T00:03:19.733+03:00 INFO  --- [pos-tcp-acceptor] c.m.payment.tcp.PosTcpServer : POS TCP server listening on port 5555
+2026-03-30T00:03:20.775+03:00 INFO  --- [SpringApplicationShutdownHook] c.m.payment.tcp.PosTcpServer : POS TCP server stopped
+2026-03-30T00:03:32.792+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : Starting PaymentMiddlewareApplication using Java 21.0.3 with PID 22356 (C:\Users\HP\Documents\GitHub\payment-middleware\target\classes started by HP in C:\Users\HP\Documents\GitHub\payment-middleware)
+2026-03-30T00:03:32.795+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : No active profile set, falling back to 1 default profile: "default"
+2026-03-30T00:03:33.353+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : Started PaymentMiddlewareApplication in 1.221 seconds (process running for 1.571)
+2026-03-30T00:03:33.360+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : Payment middleware application started successfully
+2026-03-30T00:03:33.366+03:00 INFO  --- [pos-tcp-acceptor] c.m.payment.tcp.PosTcpServer : POS TCP server listening on port 5555
+2026-03-30T00:03:44.821+03:00 INFO  --- [pool-2-thread-1] c.m.payment.tcp.PosClientHandler : Accepted TCP client connection from clientIp=192.168.1.109
+2026-03-30T00:03:46.667+03:00 INFO  --- [pool-2-thread-1] c.m.payment.tcp.PosClientHandler : Detected ASCII-hex TCP payload for clientIp=192.168.1.109, decodedHexLength=366, decodedByteLength=183
+2026-03-30T00:03:46.685+03:00 INFO  --- [pool-2-thread-1] c.m.payment.tcp.PosClientHandler : Completed TCP client connection for clientIp=192.168.1.109
+2026-03-30T00:09:23.581+03:00 INFO  --- [SpringApplicationShutdownHook] c.m.payment.tcp.PosTcpServer : POS TCP server stopped
+2026-03-30T00:13:00.511+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : Starting PaymentMiddlewareApplicationTests using Java 21.0.3 with PID 29180 (started by HP in C:\Users\HP\Documents\GitHub\payment-middleware)
+2026-03-30T00:13:00.513+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : No active profile set, falling back to 1 default profile: "default"
+2026-03-30T00:13:01.263+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : Started PaymentMiddlewareApplicationTests in 1.444 seconds (process running for 3.031)
+2026-03-30T00:13:01.273+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : Payment middleware application started successfully
+2026-03-30T00:13:01.283+03:00 INFO  --- [pos-tcp-acceptor] c.m.payment.tcp.PosTcpServer : POS TCP server listening on port 5555
+2026-03-30T00:13:02.405+03:00 INFO  --- [SpringApplicationShutdownHook] c.m.payment.tcp.PosTcpServer : POS TCP server stopped
+2026-03-30T00:13:49.708+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : Starting PaymentMiddlewareApplicationTests using Java 21.0.3 with PID 12712 (started by HP in C:\Users\HP\Documents\GitHub\payment-middleware)
+2026-03-30T00:13:49.709+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : No active profile set, falling back to 1 default profile: "default"
+2026-03-30T00:13:50.326+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : Started PaymentMiddlewareApplicationTests in 1.24 seconds (process running for 2.731)
+2026-03-30T00:13:50.335+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : Payment middleware application started successfully
+2026-03-30T00:13:50.353+03:00 INFO  --- [pos-tcp-acceptor] c.m.payment.tcp.PosTcpServer : POS TCP server listening on port 5555
+2026-03-30T00:13:51.370+03:00 INFO  --- [SpringApplicationShutdownHook] c.m.payment.tcp.PosTcpServer : POS TCP server stopped
+2026-03-30T00:14:54.102+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : Starting PaymentMiddlewareApplicationTests using Java 21.0.3 with PID 7692 (started by HP in C:\Users\HP\Documents\GitHub\payment-middleware)
+2026-03-30T00:14:54.104+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : No active profile set, falling back to 1 default profile: "default"
+2026-03-30T00:14:54.813+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : Started PaymentMiddlewareApplicationTests in 1.379 seconds (process running for 3.013)
+2026-03-30T00:14:54.822+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : Payment middleware application started successfully
+2026-03-30T00:14:54.832+03:00 INFO  --- [pos-tcp-acceptor] c.m.payment.tcp.PosTcpServer : POS TCP server listening on port 5555
+2026-03-30T00:14:55.894+03:00 INFO  --- [SpringApplicationShutdownHook] c.m.payment.tcp.PosTcpServer : POS TCP server stopped
+2026-03-30T00:17:19.231+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : Starting PaymentMiddlewareApplicationTests using Java 21.0.3 with PID 28532 (started by HP in C:\Users\HP\Documents\GitHub\payment-middleware)
+2026-03-30T00:17:19.233+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : No active profile set, falling back to 1 default profile: "default"
+2026-03-30T00:17:19.851+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplicationTests : Started PaymentMiddlewareApplicationTests in 1.22 seconds (process running for 2.645)
+2026-03-30T00:17:19.857+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : Payment middleware application started successfully
+2026-03-30T00:17:19.870+03:00 INFO  --- [pos-tcp-acceptor] c.m.payment.tcp.PosTcpServer : POS TCP server listening on port 5555
+2026-03-30T00:17:20.954+03:00 INFO  --- [SpringApplicationShutdownHook] c.m.payment.tcp.PosTcpServer : POS TCP server stopped
+2026-03-30T00:17:34.774+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : Starting PaymentMiddlewareApplication using Java 21.0.3 with PID 17824 (C:\Users\HP\Documents\GitHub\payment-middleware\target\classes started by HP in C:\Users\HP\Documents\GitHub\payment-middleware)
+2026-03-30T00:17:34.776+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : No active profile set, falling back to 1 default profile: "default"
+2026-03-30T00:17:35.346+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : Started PaymentMiddlewareApplication in 1.29 seconds (process running for 1.695)
+2026-03-30T00:17:35.352+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : Payment middleware application started successfully
+2026-03-30T00:17:35.357+03:00 INFO  --- [pos-tcp-acceptor] c.m.payment.tcp.PosTcpServer : POS TCP server listening on port 5555
+2026-03-30T00:17:35.754+03:00 INFO  --- [pool-2-thread-1] c.m.payment.tcp.PosClientHandler : Accepted TCP client connection from clientIp=192.168.1.109
+2026-03-30T00:17:40.768+03:00 INFO  --- [pool-2-thread-1] c.m.payment.tcp.PosClientHandler : Client 192.168.1.109 disconnected without sending data
+2026-03-30T00:17:53.711+03:00 INFO  --- [SpringApplicationShutdownHook] c.m.payment.tcp.PosTcpServer : POS TCP server stopped
+2026-03-30T00:18:03.947+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : Starting PaymentMiddlewareApplication using Java 21.0.3 with PID 26204 (C:\Users\HP\Documents\GitHub\payment-middleware\target\classes started by HP in C:\Users\HP\Documents\GitHub\payment-middleware)
+2026-03-30T00:18:03.949+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : No active profile set, falling back to 1 default profile: "default"
+2026-03-30T00:18:04.467+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : Started PaymentMiddlewareApplication in 1.172 seconds (process running for 1.525)
+2026-03-30T00:18:04.473+03:00 INFO  --- [main] c.m.p.PaymentMiddlewareApplication : Payment middleware application started successfully
+2026-03-30T00:18:04.480+03:00 INFO  --- [pos-tcp-acceptor] c.m.payment.tcp.PosTcpServer : POS TCP server listening on port 5555
+2026-03-30T00:18:18.324+03:00 INFO  --- [pool-2-thread-1] c.m.payment.tcp.PosClientHandler : Accepted TCP client connection from clientIp=192.168.1.109
+2026-03-30T00:18:19.918+03:00 INFO  --- [pool-2-thread-1] c.m.payment.tcp.PosClientHandler : Detected ASCII-hex TCP payload for clientIp=192.168.1.109, decodedHexLength=366, decodedByteLength=183
+2026-03-30T00:18:19.936+03:00 INFO  --- [pool-2-thread-1] c.m.payment.tcp.PosClientHandler : Completed TCP client connection for clientIp=192.168.1.109
+2026-03-30T00:26:34.081+03:00 INFO  --- [SpringApplicationShutdownHook] c.m.payment.tcp.PosTcpServer : POS TCP server stopped
